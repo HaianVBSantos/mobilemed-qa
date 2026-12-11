@@ -1,6 +1,6 @@
 # QA – Plataforma Médica Mobilemed
 
-![Testes](https://img.shields.io/badge/testes-78-blue) ![Passaram](https://img.shields.io/badge/passaram-51-brightgreen) ![Falharam](https://img.shields.io/badge/falharam%20(defeitos)-27-red) ![Defeitos](https://img.shields.io/badge/defeitos-17-orange) ![Responsivo](https://img.shields.io/badge/mobile%20%2B%20tablet-testado-blueviolet) ![A11y](https://img.shields.io/badge/acessibilidade-axe--core-informational) ![Playwright](https://img.shields.io/badge/Playwright-API%20%2B%20E2E-2EAD33?logo=playwright) ![CI](https://github.com/Dev-Haian/mobilemed-qa/actions/workflows/qa.yml/badge.svg)
+![Testes](https://img.shields.io/badge/testes-78-blue) ![Passaram](https://img.shields.io/badge/passaram-51-brightgreen) ![Falharam](https://img.shields.io/badge/falharam%20(defeitos)-27-red) ![Defeitos](https://img.shields.io/badge/defeitos-17-orange) ![Responsivo](https://img.shields.io/badge/mobile%20%2B%20tablet-testado-blueviolet) ![A11y](https://img.shields.io/badge/acessibilidade-axe--core-informational) ![Playwright](https://img.shields.io/badge/Playwright-API%20%2B%20E2E-2EAD33?logo=playwright) ![CI](https://github.com/HaianVBSantos/mobilemed-qa/actions/workflows/qa.yml/badge.svg)
 
 Solução do teste técnico de QA da Mobilemed. O projeto testa a aplicação **real**: o GitHub Actions sobe o PostgreSQL 17, a API NestJS e o front Angular do desafio e roda **78 testes automatizados** de API e de interface com Playwright, incluindo **responsividade** (celular e tablet) e **acessibilidade** (WCAG 2.1 AA).
 
@@ -102,7 +102,7 @@ flowchart LR
 | `.github/workflows/qa.yml` | Pipeline que sobe a aplicação e roda tudo |
 
 ## Evidências
-Cada execução no [GitHub Actions](https://github.com/Dev-Haian/mobilemed-qa/actions) publica:
+Cada execução no [GitHub Actions](https://github.com/HaianVBSantos/mobilemed-qa/actions) publica:
 - **um resumo na própria página da execução**, com a tabela de testes;
 - **o artefato `relatorio-qa`**, com o relatório HTML do Playwright, os traces, os vídeos das falhas de interface e os logs da API e do front.
 
